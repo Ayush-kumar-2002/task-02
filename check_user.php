@@ -1,7 +1,7 @@
 <?php
 header('Content-Type: application/json');
 
-$takenUsernames = ['admin', 'sandeep', 'testuser'];
+$takenUsernames = ['admin', 'ayush', 'testuser'];
 $takenEmails = ['admin@example.com', 'test@example.com'];
 
 if (isset($_GET['username'])) {

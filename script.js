@@ -1,5 +1,5 @@
 // Dummy existing users for client-side fallback when PHP server isn't running
-const existingUsers = ['admin', 'sandeep', 'testuser'];
+const existingUsers = ['admin', 'ayush', 'testuser'];
 const existingEmails = ['admin@example.com', 'test@example.com'];
 
 // Switch between Login and Register forms
